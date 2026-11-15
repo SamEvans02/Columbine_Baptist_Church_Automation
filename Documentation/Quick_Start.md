@@ -19,7 +19,7 @@
     - The absolute path is the complete location in which a file or directory (folder) resides, beginning with the root directory ( _**/**_ ) 
 12. Drag the _Hello_World.py_ file from the _Desktop_ to the _scripts_ folder 
 13. In the _Scripts_ window, select _Script Log_ and you should now see your message 
-    - If this doesn't work, try right-clicking the _Hello_World.py_ script, selecting _Reload_, and opening _Script Log_ again 
+    - If this doesn't work, try right-clicking the _Hello\_World.py_ script, selecting _Reload_, and opening _Script Log_ again 
 14. Congratulations, you just sucessfully ran your first Python script inside of OBS Studio!! 
 <br><br><br><br><br><br>
 
